@@ -1,0 +1,8 @@
+--- EELARVE KOKKUVOTE ---
+Konto hetkeseis: 2257.50 EUR
+
+Kategooriate loikes:
+ - Palk: 2500.00 EUR
+ - Meelelahutus: -30.00 EUR
+ - Toit: -12.50 EUR
+ - Transport: -200.00 EUR
